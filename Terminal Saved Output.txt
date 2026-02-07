@@ -1,0 +1,61 @@
+Last login: Mon Feb  2 13:57:54 on console
+imtiazsarkar@imtiazs-MacBook-Air ~ % cd path\to\haXplore
+
+cd: no such file or directory: pathtohaXplore
+imtiazsarkar@imtiazs-MacBook-Air ~ % cd Desktop\haXplore
+
+cd: no such file or directory: DesktophaXplore
+imtiazsarkar@imtiazs-MacBook-Air ~ % cd ~/Desktop/haXplore
+
+imtiazsarkar@imtiazs-MacBook-Air haXplore % python -m venv venv
+
+zsh: command not found: python
+imtiazsarkar@imtiazs-MacBook-Air haXplore % python3 --version
+
+Python 3.14.2
+imtiazsarkar@imtiazs-MacBook-Air haXplore % python3 -m venv venv
+
+imtiazsarkar@imtiazs-MacBook-Air haXplore % source venv/bin/activate
+
+(venv) imtiazsarkar@imtiazs-MacBook-Air haXplore % pip install -r requirements.txt
+
+
+[notice] A new release of pip is available: 25.3 -> 26.0
+[notice] To update, run: pip install --upgrade pip
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'
+(venv) imtiazsarkar@imtiazs-MacBook-Air haXplore % pip3 install -r requirements.txt
+
+
+[notice] A new release of pip is available: 25.3 -> 26.0
+[notice] To update, run: pip install --upgrade pip
+ERROR: Could not open requirements file: [Errno 2] No such file or directory: 'requirements.txt'
+(venv) imtiazsarkar@imtiazs-MacBook-Air haXplore % ls
+
+main.py	venv
+(venv) imtiazsarkar@imtiazs-MacBook-Air haXplore % nano requirements.txt
+
+
+  UW PICO 5.09                 File: requirements.txt                 Modified  
+
+fastapi
+uvicorn[standard]
+pydantic
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+^G Get Help  ^O WriteOut  ^R Read File ^Y Prev Pg   ^K Cut Text  ^C Cur Pos   
+^X Exit      ^J Justify   ^W Where is  ^V Next Pg   ^U UnCut Text^T To Spell  
